@@ -1,0 +1,14 @@
+package com.example.padelo.enums;
+
+public enum NotificationType {
+    FRIEND_REQUEST,
+    FRIEND_REQUEST_ACCEPTED,
+    MESSAGE_RECEIVED,
+    POST_LIKED,
+    COMMENT_RECEIVED,
+    POST_REVIEWED,
+    POST_APPROVED,
+    MATCH_SECRET_BIO_REQUEST,
+    MATCH_SECRET_BIO_ACCEPTED
+
+}
